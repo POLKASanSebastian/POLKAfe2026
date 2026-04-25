@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -10,13 +10,14 @@
 
         :root {
             --polka-klein: #002FA7;
+            --polka-cream: #F4F1EA; /* Color crema extraído del cartel */
+            --polka-cream-dark: #E6E2D6; /* Tono más oscuro para el fondo exterior */
             --polka-white: #ffffff;
-            --polka-soft-highlight: rgba(0, 47, 167, 0.05);
         }
 
         body {
             font-family: 'Montserrat', sans-serif;
-            background-color: #f4f4f4;
+            background-color: var(--polka-cream-dark);
             color: var(--polka-klein);
             margin: 0;
             padding: 20px;
@@ -25,7 +26,7 @@
         .menu-container {
             max-width: 1200px;
             margin: 0 auto;
-            background-color: var(--polka-white);
+            background-color: var(--polka-cream);
             border: 4px solid var(--polka-klein);
             padding: 40px;
             position: relative;
@@ -37,9 +38,9 @@
 
         .logo-header {
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 50px;
             border-bottom: 2px solid var(--polka-klein);
-            padding-bottom: 20px;
+            padding-bottom: 25px;
         }
 
         .logo-main {
@@ -58,16 +59,6 @@
             opacity: 0.9;
         }
 
-        .logo-historia {
-            font-size: 0.65rem;
-            font-weight: 400;
-            letter-spacing: 2px;
-            color: var(--polka-klein);
-            margin-top: 8px;
-            font-style: italic;
-            opacity: 0.75;
-        }
-
         .section-title {
             background-color: var(--polka-klein);
             color: white;
@@ -78,18 +69,6 @@
             margin-bottom: 20px;
             font-size: 0.9rem;
             display: inline-block;
-        }
-
-        .item-group {
-            padding: 8px;
-            margin: -8px;
-            border-radius: 6px;
-            transition: background-color 0.3s ease;
-        }
-
-        .highlighted-item {
-            background-color: var(--polka-soft-highlight);
-            border: 1px dashed rgba(0, 47, 167, 0.2);
         }
 
         .item-row {
@@ -110,7 +89,6 @@
             font-weight: 800;
             font-size: 0.9rem;
             margin-left: 10px;
-            white-space: nowrap;
         }
 
         .item-desc {
@@ -135,15 +113,15 @@
         .combo-box {
             border: 3px solid var(--polka-klein);
             padding: 25px;
-            background-color: #f0f4ff;
+            background-color: var(--polka-white);
             height: 100%;
         }
 
-        .specials-column-box {
-            background-color: #fafafa;
-            border: 1px solid #eee;
-            padding: 15px;
-            border-radius: 4px;
+        .specials-box {
+            border: 1px solid var(--polka-klein);
+            padding: 25px;
+            background-color: #EBE7DF;
+            height: 100%;
         }
 
         .combo-item-title {
@@ -170,30 +148,20 @@
             padding: 25px;
             height: 100%;
         }
-
+        
         .highlight-box .item-name, .highlight-box .item-price { color: white; }
         .highlight-box .item-desc { color: #d1dfff; }
-        .highlight-box .section-title { background-color: white; color: var(--polka-klein); }
+        .highlight-box .section-title { background-color: var(--polka-cream); color: var(--polka-klein); }
 
         .footer {
-            margin-top: 40px;
+            margin-top: 50px;
             text-align: center;
-            font-size: 0.65rem;
+            font-size: 0.7rem;
             font-weight: 700;
             letter-spacing: 2px;
             text-transform: uppercase;
-            border-top: 2px solid var(--polka-klein);
+            border-top: 1px solid #eee;
             padding-top: 20px;
-        }
-
-        .footer-raimundo {
-            margin-top: 14px;
-            font-size: 0.6rem;
-            font-weight: 400;
-            font-style: italic;
-            color: var(--polka-klein);
-            opacity: 0.7;
-            line-height: 1.7;
         }
 
         .schedule {
@@ -206,158 +174,146 @@
         @media (max-width: 768px) {
             .logo-main { font-size: 2.5rem; letter-spacing: 6px; }
             .menu-container { padding: 20px; }
-            .logo-sub { letter-spacing: 4px; font-size: 0.7rem; }
         }
     </style>
 </head>
 <body>
 
 <div class="menu-container">
-
-    <!-- CABECERA -->
     <div class="logo-header">
         <div class="logo-main">PÓLKAFE</div>
         <div class="logo-sub">COFFEE & BREAKFAST — CARTA 2026</div>
-        <div class="logo-historia">En la Plaza Sarriegi desde 1991 · San Sebastián · Café con CARIÑO</div>
     </div>
 
     <!-- CUERPO SUPERIOR -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-4 mb-10">
-
-        <!-- COL 1: EL CAFÉ -->
+        
+        <!-- COL 1: CAFÉ -->
         <div>
             <div class="section-title">El Café</div>
-            <p class="text-[0.65rem] italic mb-6 leading-relaxed">
-                Tostado por <strong>Zabala Kafeak, desde 1920</strong>.
-            </p>
-
+            <p class="text-[0.65rem] italic mb-6 leading-relaxed">Granos de origen único y tostado artesanal.</p>
+            
             <div class="item-row"><span class="item-name">Espresso</span><span class="item-price">1,60€</span></div>
-            <div class="item-desc">Concentrado, redondo y sin concesiones.</div>
+            <div class="item-desc">Concentrado y redondo.</div>
 
             <div class="item-row"><span class="item-name">Cortado</span><span class="item-price">1,80€</span></div>
-            <div class="item-desc">Espresso con un toque de leche vaporizada.</div>
+            <div class="item-desc">Espresso con un toque de leche.</div>
 
             <div class="item-row"><span class="item-name">Flat White</span><span class="item-price">2,80€</span></div>
             <div class="item-desc">Doble ristretto, micro-espuma.</div>
 
             <div class="item-row"><span class="item-name">Cappuccino</span><span class="item-price">2,60€</span></div>
-            <div class="item-desc">Espresso, leche y espuma a partes iguales.</div>
+            <div class="item-desc">Equilibrio entre café y crema.</div>
 
             <div class="item-row"><span class="item-name">Latte</span><span class="item-price">3,00€</span></div>
             <div class="item-desc">Suave, cremoso y largo.</div>
 
             <div class="item-row"><span class="item-name">Infusiones</span><span class="item-price">2,20€</span></div>
-            <div class="item-desc">Selección de tés e infusiones de hoja suelta.</div>
+            <div class="item-desc">Tés de hoja suelta seleccionados.</div>
         </div>
 
-        <!-- COL 2: ESPECIALES & DULCES -->
-        <div>
-            <div class="section-title">Especiales & Dulces</div>
-            <p class="text-[0.65rem] italic mb-6">Nuestras creaciones más queridas.</p>
-
-            <div class="item-row"><span class="item-name">Salmón & Poché ⭐</span><span class="item-price">8,50€</span></div>
-            <div class="item-desc">Salmón ahumado, huevo poché, alcaparras y eneldo fresco sobre hogaza.</div>
-
-            <div class="item-row"><span class="item-name">Aguacate & Poché</span><span class="item-price">7,50€</span></div>
-            <div class="item-desc">Aguacate, huevo poché y sal Maldon. El clásico instantáneo.</div>
-
-            <div class="item-row"><span class="item-name">Nutella & Nueces</span><span class="item-price">4,50€</span></div>
-            <div class="item-desc">Golosa, crujiente y sin complejos.</div>
-
-            <div class="item-row"><span class="item-name">Plátano Caramelizado & Cacahuete</span><span class="item-price">4,95€</span></div>
-            <div class="item-desc">Plátano caramelizado, con un toque de crema de cacahuete.</div>
-        </div>
-
-        <!-- COL 3: TOSTAS HOGAZA -->
+        <!-- COL 2: TOSTAS HOGAZA -->
         <div>
             <div class="section-title">Tostas Hogaza</div>
-            <p class="text-[0.65rem] italic mb-6">Pan de la abuela, tostado al momento.</p>
+            <p class="text-[0.65rem] italic mb-6">Masa madre local, tostado al momento.</p>
 
-            <div class="item-group highlighted-item mb-4">
-                <div class="item-row">
-                    <span class="item-name">Salmón Ahumado, Queso Fresco</span>
-                    <span class="item-price">6,50€</span>
-                </div>
-                <div class="item-desc">Mar y tierra en cada bocado. Con nueces crujientes.</div>
-            </div>
+            <div class="item-row"><span class="item-name">Tomate, AOVE y Sal</span><span class="item-price">3,90€</span></div>
+            <div class="item-desc">La sencillez perfecta.</div>
 
-            <div class="item-row">
-                <span class="item-name">Jamón Ibérico y Guacamole</span>
-                <span class="item-price">6,50€</span>
-            </div>
-            <div class="item-desc">Contundente. Para los que desayunan en serio.</div>
+            <div class="item-row"><span class="item-name">Aguacate y Tomate</span><span class="item-price">6,50€</span></div>
+            <div class="item-desc">Aguacate de temporada y AOVE.</div>
 
-            <div class="item-row">
-                <span class="item-name">Aguacate, Tomate, Sal Maldon y AOVE</span>
-                <span class="item-price">5,75€</span>
-            </div>
-            <div class="item-desc">La combinación perfecta sobre pan de masa madre.</div>
+            <div class="item-row"><span class="item-name">Ibérico y Guacamole</span><span class="item-price">5,50€</span></div>
+            <div class="item-desc">Jamón serrano y base de tomate.</div>
 
             <div class="item-row"><span class="item-name">Mozzarella & Pesto</span><span class="item-price">4,50€</span></div>
-            <div class="item-desc">Italia en una tosta. Mozzarella fresca y albahaca.</div>
+            <div class="item-desc">Fresca con pesto de albahaca.</div>
 
-            <div class="item-row"><span class="item-name">Hummus Casero</span><span class="item-price">4,50€</span></div>
-            <div class="item-desc">Pimentón de la Vera y nueces. Receta propia.</div>
-        </div>
-    </div>
-
-    <!-- BLOQUE INFERIOR -->
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
-        <!-- SIGNATURE DRINKS -->
-        <div class="highlight-box rounded-sm">
-            <div class="section-title">Signature Drinks</div>
-
-            <div class="item-row"><span class="item-name">Espresso Tónico <span class="tag tag-signature">Ó</span></span><span class="item-price">4,50€</span></div>
-            <div class="item-desc">Espresso frío sobre agua tónica, piel de lima y hielo. Adictivo.</div>
-
-            <div class="item-row"><span class="item-name">Iced Latte de Avena</span><span class="item-price">4,20€</span></div>
-            <div class="item-desc">Doble espresso, leche de avena fría y hielo.</div>
-
-            <div class="item-row"><span class="item-name">Vainilla Bourbon</span><span class="item-price">4,00€</span></div>
-            <div class="item-desc">Espresso, leche vaporizada y sirope de vainilla natural.</div>
+            <div class="item-row"><span class="item-name">Hummus & Nueces</span><span class="item-price">4,50€</span></div>
+            <div class="item-desc">Casero con pimentón de la Vera.</div>
         </div>
 
-        <!-- BOWLS & SMOOTHIES -->
-        <div class="specials-column-box">
-            <div class="section-title" style="background-color: transparent; color: var(--polka-klein); padding-left: 0; border-bottom: 2px solid var(--polka-klein);">Bowls & Smoothies</div>
-
-            <div class="item-row mt-4"><span class="item-name">Power Morning</span><span class="item-price">6,50€</span></div>
-            <div class="item-desc">Yogourt, granola artesana, crema de cacahuete, miel y frutos rojos.</div>
+        <!-- COL 3: BOWLS & SMOOTHIES -->
+        <div>
+            <div class="section-title">Bowls & Smoothies</div>
+            <p class="text-[0.65rem] italic mb-6">Opciones frescas y nutritivas.</p>
 
             <div class="item-row"><span class="item-name">Yogurt Clásico</span><span class="item-price">5,50€</span></div>
-            <div class="item-desc">Yogurt, granola artesana y coulis de fresa natural.</div>
+            <div class="item-desc">Granola artesana y frutos rojos.</div>
 
-            <div class="item-row"><span class="item-name">Purple Power Smoothie</span><span class="item-price">5,25€</span></div>
-            <div class="item-desc">Arándano, mango, plátano y bebida de avena.</div>
-        </div>
+            <div class="item-row"><span class="item-name">Green Bowl <span class="text-[0.6rem] opacity-70">(TEMP.)</span></span><span class="item-price">6,90€</span></div>
+            <div class="item-desc">Yogur natural, kiwi, espinacas baby, pepino, menta y semillas de chía. Sí, sabe mejor de lo que parece.</div>
 
-        <!-- COMBOS DESAYUNO -->
-        <div class="combo-box rounded-sm">
-            <h4 class="text-center font-extrabold text-[0.9rem] mb-1 tracking-widest uppercase">Combos Desayuno</h4>
-            <p class="text-center text-[0.65rem] italic mb-6 border-b-2 pb-3 font-medium" style="border-color: var(--polka-klein);">Porque las cosas buenas van mejor juntas.</p>
+            <div class="item-row"><span class="item-name">Power Morning</span><span class="item-price">6,50€</span></div>
+            <div class="item-desc">Granola artesana, crema de cacahuete, miel cruda y frutos rojos. Para empezar el día sin frenos.</div>
 
-            <div class="combo-item-title"><span>BRUNCH MENU</span><span>15,50€</span></div>
-            <div class="combo-item-desc">Tosta con huevo + signature drink + bowl o smoothie. El ritual completo.</div>
+            <div class="item-row"><span class="item-name">Smoothie Tropical</span><span class="item-price">5,50€</span></div>
+            <div class="item-desc">Mango, piña y naranja natural.</div>
 
-            <div class="combo-item-title"><span>POWER POLKA</span><span>11,90€</span></div>
-            <div class="combo-item-desc">Tosta salada + café + smoothie o yogurt bowl.</div>
-
-            <div class="combo-item-title"><span>BÁSICO</span><span>8,50€</span></div>
-            <div class="combo-item-desc">Tosta clásica + café + zumo de naranja.</div>
+            <div class="item-row"><span class="item-name">Purple Power</span><span class="item-price">5,25€</span></div>
+            <div class="item-desc">Arándano, mango y plátano.</div>
         </div>
     </div>
 
-    <!-- PIE DE PÁGINA -->
+    <!-- BLOQUE INFERIOR UNIFICADO -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- FIRMA (AZUL) -->
+        <div class="highlight-box rounded-lg shadow-lg">
+            <div class="section-title">Signature Drinks</div>
+            <div class="item-row"><span class="item-name">Espresso Tónico <span class="tag tag-signature">Ó</span></span><span class="item-price">4,50€</span></div>
+            <div class="item-desc">Espresso frío sobre agua tónica, piel de lima y hielo. Raro a primera vista. Adictivo desde el primer sorbo.</div>
+
+            <div class="item-row"><span class="item-name">Iced Latte Avena</span><span class="item-price">4,20€</span></div>
+            <div class="item-desc">Doble espresso, leche de avena fría y hielo. El que pides una vez y repites el resto del verano.</div>
+
+            <div class="item-row"><span class="item-name">Vainilla Bourbon</span><span class="item-price">4,00€</span></div>
+            <div class="item-desc">Espresso, leche vaporizada y sirope de vainilla bourbon natural. Sin artificiales. Sin disculpas.</div>
+        </div>
+
+        <!-- ESPECIALES & DULCES -->
+        <div class="specials-box rounded-lg shadow-sm flex flex-col justify-center">
+            <h4 class="text-[0.7rem] font-bold mb-4 tracking-widest uppercase text-center border-b pb-2 text-blue-800">Especiales & Dulces</h4>
+            
+            <div class="item-row"><span class="item-name">Aguacate & Poché</span><span class="item-price">7,50€</span></div>
+            <div class="item-desc">Huevo poché en su punto sobre hogaza de masa madre.</div>
+
+            <div class="item-row"><span class="item-name">Salmón & Poché</span><span class="item-price">8,50€</span></div>
+            <div class="item-desc">Salmón ahumado, huevo poché, alcaparras y eneldo fresco sobre hogaza de masa madre. La tosta que justifica madrugar.</div>
+
+            <div class="item-row"><span class="item-name">Nutella & Nueces</span><span class="item-price">4,50€</span></div>
+            <div class="item-desc">Cacao y crujiente de nuez.</div>
+
+            <div class="item-row"><span class="item-name">Plátano & Cacahuete</span><span class="item-price">4,95€</span></div>
+            <div class="item-desc">Plátano y crema de cacahuete.</div>
+        </div>
+
+        <!-- COMBOS -->
+        <div class="combo-box rounded-lg shadow-sm">
+            <h4 class="text-center font-extrabold text-[0.9rem] mb-1 tracking-widest uppercase">Combos Desayuno</h4>
+            <p class="text-center text-[0.65rem] italic mb-6 border-b-2 border-blue-200 pb-3 font-medium">Porque las cosas buenas van mejor juntas.</p>
+            
+            <div>
+                <div class="combo-item-title"><span>BASIC</span> <span>8,50€</span></div>
+                <div class="combo-item-desc">Tosta clásica (tomate o mantequilla) + café (espresso, cortado o latte) + zumo de naranja natural.</div>
+            </div>
+
+            <div>
+                <div class="combo-item-title"><span>POWER</span> <span>11,90€</span></div>
+                <div class="combo-item-desc">Tosta salada a elegir (hasta 6,50€) + café a elegir + smoothie o yogurt bowl clásico.</div>
+            </div>
+
+            <div>
+                <div class="combo-item-title"><span>BRUNCH MENU</span> <span>15,50€</span></div>
+                <div class="combo-item-desc">Tosta con huevo a elegir + signature drink + yogurt bowl o smoothie.</div>
+            </div>
+        </div>
+    </div>
+
     <div class="footer">
         <div class="schedule">HORARIO: 9:00 A 13:00</div>
-        
-        <div class="footer-raimundo">
-            PÓLKAFE es parte de PÓLKA, homenaje al maestro Raimundo Sarriegui Echeverría (1838–1913).<br>
-            Compositor donostiarra, autor de la Marcha de San Sebastián. Llevamos en su plaza desde 1991.
-        </div>
+        CAFETERÍA DE ESPECIALIDAD • SAN SEBASTIÁN • SIN AZÚCARES AÑADIDOS
     </div>
-
 </div>
 
 </body>
